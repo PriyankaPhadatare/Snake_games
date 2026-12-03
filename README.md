@@ -143,7 +143,7 @@ emcc game.c -O2 -s WASM=1 -s MODULARIZE=1 -s EXPORT_NAME=createWormModule -s EXP
 
 **Development Tool:** Visual Studio Code
 
-## 🏁 Conclusion
+## Conclusion
 
 Wormsurve demonstrates the practical application of the Queue data structure through an interactive game. The project helps understand FIFO operations, insertion, deletion, and real-time data management using C programming.
 
