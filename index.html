@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Wormsurve - Worm Survival</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🐍 WORMSURVE</h1>
+        <p>Worm Survival Game</p>
+        <span id="status">Ready to Play</span>
+    </header>
+
+    <div class="scoreboard">
+        <div class="box">
+            <h3>Score</h3>
+            <p id="score">0</p>
+        </div>
+
+        <div class="box">
+            <h3>Length</h3>
+            <p id="length">3</p>
+        </div>
+
+        <div class="box">
+            <h3>Time</h3>
+            <p id="timer">00:00</p>
+        </div>
+    </div>
+
+    <div id="board"></div>
+
+    <div class="controls">
+        <button onclick="startGame()">Start / Restart</button>
+        <button onclick="pauseGame()">Pause</button>
+    </div>
+
+    <div class="instructions">
+        <h2>How to Play</h2>
+        <p>⬆ Move Up</p>
+        <p>⬇ Move Down</p>
+        <p>⬅ Move Left</p>
+        <p>➡ Move Right</p>
+        <p>Eat yellow balls to increase your length.</p>
+        <p>Avoid walls and your own body.</p>
+    </div>
+
+</div>
+
+<script src="game.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>

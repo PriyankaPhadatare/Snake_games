@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #d8f8df, #a8e6bd);
+    min-height: 100vh;
+    padding: 25px 12px;
+    color: #183d2a;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 8px 30px #174c3030;
+}
+
+header h1 {
+    color: #176b3b;
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+header p {
+    margin-bottom: 12px;
+    color: #63806c;
+}
+
+#status {
+    display: inline-block;
+    background: #d9f5e2;
+    color: #176b3b;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.box {
+    flex: 1;
+    padding: 15px;
+    background: #e8f8ec;
+    border-radius: 12px;
+}
+
+.box h3 {
+    font-size: 14px;
+    color: #53715d;
+}
+
+.box p {
+    font-size: 25px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(20, 1fr);
+    width: 100%;
+    aspect-ratio: 20 / 12;
+    border: 5px solid #176b3b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cell {
+    background: #80e49b;
+    border: 1px solid #6cd98b;
+}
+
+.cell:nth-child(even) {
+    background: #a3f0b7;
+}
+
+.worm {
+    background: #ff981f !important;
+    border: 2px solid #b45b0b;
+    border-radius: 5px;
+}
+
+.head {
+    background: #ed553d !important;
+    border: 3px solid #a52c20;
+    border-radius: 7px;
+}
+
+.food {
+    background: #ffd52e !important;
+    border: 3px solid #d19c00;
+    border-radius: 50%;
+}
+
+.wall {
+    background: #9c4824 !important;
+    border: 2px solid #713018;
+}
+
+.controls {
+    margin: 20px;
+}
+
+button {
+    padding: 12px 22px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    background: #16834c;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #105d35;
+}
+
+.instructions {
+    background: #f0faf2;
+    padding: 18px;
+    border-radius: 12px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.instructions h2 {
+    color: #176b3b;
+    margin-bottom: 8px;
+}
+
+@media(max-width: 500px) {
+    .container {
+        padding: 12px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .scoreboard {
+        gap: 6px;
+    }
+
+    .box {
+        padding: 10px 5px;
+    }
+}
